@@ -15,6 +15,6 @@ sqlparse==0.4.3
 tzdata==2023.3
 urllib3==1.26.15
 wrapt==1.15.0
-cachetools==5.3.1
+cachetools==7.1.7
 drf-spectacular==0.26.1
 whitenoise==6.4.0
